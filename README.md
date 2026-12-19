@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hamida Ashraf
 
-<!--
-**Meda2244/Meda2244** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Systems graduate · full-stack developer (MEAN & MERN)
 
-Here are some ideas to get you started:
+**About:** Information Systems graduate working with the MEAN stack (MongoDB, Express, Angular, Node.js) and the MERN stack (MongoDB, Express, React, Node.js). Currently studying the MEAN stack through the NTI scholarship.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech:** JavaScript, Node.js, Express, MongoDB, Mongoose, Angular, React, Handlebars, HTML, CSS
+
+## Projects
+
+- **[EHR-system](https://github.com/Meda2244/EHR-system)** — REST API for an electronic health record system built with Express and MongoDB: JWT authentication with roles, appointments, medical reports with PDF export, email and SMS notifications, and real-time updates over Socket.IO.
+- **[Dash-Board](https://github.com/Meda2244/Dash-Board)** — React dashboard (Vite) that loads users from an API into cards, with search and delete.
+- **[2t-Node](https://github.com/Meda2244/2t-Node)** — Express server rendering Handlebars views with shared partials, static assets and a custom 404 page.
