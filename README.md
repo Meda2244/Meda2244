@@ -1,8 +1,8 @@
 # Hamida Ashraf
 
-Information Systems graduate · full-stack developer (MEAN & MERN)
+Full-stack developer (MEAN & MERN)
 
-**About:** Information Systems graduate working with the MEAN stack (MongoDB, Express, Angular, Node.js) and the MERN stack (MongoDB, Express, React, Node.js). Currently studying the MEAN stack through the NTI scholarship.
+**About:** Full-stack developer working with the MEAN stack (MongoDB, Express, Angular, Node.js) and the MERN stack (MongoDB, Express, React, Node.js). Currently studying the MEAN stack through the NTI scholarship.
 
 **Tech:** JavaScript, Node.js, Express, MongoDB, Mongoose, Angular, React, Handlebars, HTML, CSS
 
