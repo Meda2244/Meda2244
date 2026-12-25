@@ -8,4 +8,4 @@ Full-stack developer in Zagazig, Egypt. I work mostly in MEAN (MongoDB, Express,
 
 Portfolio, with both live projects: https://hamida-portfolio.surge.sh/
 
-Right now most of my time goes to the NTI MEAN track.
+Two of these are live: Medical Guide and Zz0 Cafe, both linked from the portfolio page above.
