@@ -9,3 +9,17 @@ Full-stack developer. I work mostly in MEAN (MongoDB, Express, Angular, Node.js)
 Portfolio, with both live projects: https://hamida-portfolio.surge.sh/
 
 Two of these are live: Medical Guide and Zz0 Cafe, both linked from the portfolio page above.
+
+## Projects and links
+
+**Medical Guide** — electronic health record and clinic management system (React, Express, MongoDB Atlas, JWT auth). Live: https://medical-guide-eta.vercel.app/
+
+**Zz0 Cafe** — Angular coffee-house site with a menu, cart and table reservations. Live: https://zz0-cafe.vercel.app — code: https://github.com/Meda2244/zz0-cafe
+
+Portfolio: https://hamida-portfolio.surge.sh/
+
+LinkedIn: https://www.linkedin.com/in/hamida-ashraf-a171a9408/
+
+CV: https://hamida-portfolio.surge.sh/Hamida-Ashraf-CV.pdf
+
+Email: hamidaashraf056@gmail.com
