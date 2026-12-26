@@ -1,4 +1,4 @@
-Full-stack developer in Zagazig, Egypt. I work mostly in MEAN (MongoDB, Express, Angular, Node.js), and in MERN too.
+Full-stack developer. I work mostly in MEAN (MongoDB, Express, Angular, Node.js), and in MERN too.
 
 **EHR-system**: REST API for an electronic health record system, built with Express and MongoDB. JWT auth with roles, appointments, medical reports with PDF export, email and SMS notifications.
 
