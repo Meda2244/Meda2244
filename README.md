@@ -6,7 +6,7 @@ Full-stack developer. I work mostly in MEAN (MongoDB, Express, Angular, Node.js)
 
 **express-handlebars-site**: an Express server rendering Handlebars views with shared partials, static assets and a custom 404.
 
-Portfolio, with both live projects: https://hamida-portfolio.surge.sh/
+Portfolio, with both live projects: https://hamida-portfolio.vercel.app/
 
 Two of these are live: Medical Guide and Zz0 Cafe, both linked from the portfolio page above.
 
@@ -16,10 +16,10 @@ Two of these are live: Medical Guide and Zz0 Cafe, both linked from the portfoli
 
 **Zz0 Cafe** — Angular coffee-house site with a menu, cart and table reservations. Live: https://zz0-cafe.vercel.app — code: https://github.com/Meda2244/zz0-cafe
 
-Portfolio: https://hamida-portfolio.surge.sh/
+Portfolio: https://hamida-portfolio.vercel.app/
 
 LinkedIn: https://www.linkedin.com/in/hamida-ashraf-a171a9408/
 
-CV: https://hamida-portfolio.surge.sh/Hamida-Ashraf-CV.pdf
+CV: https://hamida-portfolio.vercel.app/Hamida-Ashraf-CV.pdf
 
 Email: hamidaashraf056@gmail.com
